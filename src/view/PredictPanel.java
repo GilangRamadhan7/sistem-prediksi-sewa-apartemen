@@ -131,9 +131,26 @@ public class PredictPanel extends JPanel {
             keTabPelatihan.run();
             return;
         }
+        String namaPenyewa = pNama.getText().trim();
+        if (namaPenyewa.isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Nama penyewa tidak boleh kosong.", "Validasi Input", JOptionPane.WARNING_MESSAGE);
+            return;
+        }
+        int lamaBulan = (Integer) pLama.getValue();
+        int riwTerlambat = (Integer) pRiw.getValue();
+        if (riwTerlambat > lamaBulan) {
+            JOptionPane.showMessageDialog(
+                    this,
+                    "Riwayat terlambat tidak boleh melebihi lama tinggal (" + lamaBulan + " bulan).",
+                    "Validasi Input",
+                    JOptionPane.WARNING_MESSAGE
+            );
+            return;
+        }
+
         DecisionTree model = svc.getModel();
         String[] f = {(String) pTipe.getSelectedItem(), (String) pKerja.getSelectedItem(), (String) pBayar.getSelectedItem(),
-            String.valueOf(pLama.getValue()), String.valueOf(pRasio.getValue()), String.valueOf(pRiw.getValue())};
+            String.valueOf(lamaBulan), String.valueOf(pRasio.getValue()), String.valueOf(riwTerlambat)};
         List<Node> nodes = new ArrayList<Node>();
         List<String> conds = new ArrayList<String>();
         Node leaf = model.predict(f, nodes, conds);
@@ -143,10 +160,12 @@ public class PredictPanel extends JPanel {
         resLabel.setForeground(Color.WHITE);
         resLabel.setBackground(late ? RED : GREEN);
         double pl = leaf.n() == 0 ? 0 : 100.0 * leaf.late / leaf.n();
-        resProb.setText(String.format("Peluang terlambat: %.1f%%  (%d dari %d sampel pada daun)", pl, leaf.late, leaf.n()));
+        String kategoriRisiko = pl >= 70.0 ? "Tinggi" : (pl >= 40.0 ? "Sedang" : "Rendah");
+        resProb.setText(String.format("Peluang terlambat: %.1f%% (%s)  (%d dari %d sampel pada daun)", pl, kategoriRisiko, leaf.late, leaf.n()));
 
         StringBuilder sb = new StringBuilder();
-        sb.append("Penyewa : ").append(pNama.getText()).append("\n\nJALUR KEPUTUSAN:\n");
+        sb.append("Penyewa : ").append(namaPenyewa).append("\n");
+        sb.append("Ringkasan : Risiko ").append(kategoriRisiko).append(String.format(" (%.1f%%)", pl)).append("\n\nJALUR KEPUTUSAN:\n");
         for (int i = 0; i < conds.size(); i++) {
             sb.append(" ").append(i + 1).append(". ").append(conds.get(i)).append("\n");
         }
@@ -159,6 +178,6 @@ public class PredictPanel extends JPanel {
         pathArea.setText(sb.toString());
         pathArea.setCaretPosition(0);
         treePanel.highlight(nodes);
-        status.accept("  Prediksi " + pNama.getText() + ": " + leaf.label);
+        status.accept("  Prediksi " + namaPenyewa + ": " + leaf.label);
     }
 }
