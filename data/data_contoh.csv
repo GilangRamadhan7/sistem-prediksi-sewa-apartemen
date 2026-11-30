@@ -1,0 +1,101 @@
+Nama Penyewa,Tipe Unit,Pekerjaan,Metode Bayar,Lama Tinggal (bln),Rasio Sewa/Penghasilan (%),Riwayat Terlambat (x/12 bln),Status Pembayaran
+Sari Wijaya,Studio,Karyawan Tetap,Tunai,18,35,0,Tepat Waktu
+Sari Lestari,3 Kamar,Karyawan Tetap,Auto-debit,6,33,0,Tepat Waktu
+Fitri Kusuma,3 Kamar,Karyawan Tetap,Transfer,38,37,0,Tepat Waktu
+Dewi Saputra,2 Kamar,Karyawan Kontrak,Auto-debit,14,68,0,Tepat Waktu
+Maya Wijaya,2 Kamar,Wiraswasta,Transfer,3,66,1,Terlambat
+Hadi Hidayat,2 Kamar,Wiraswasta,Tunai,24,56,0,Terlambat
+Fitri Saputra,Studio,Karyawan Tetap,Auto-debit,25,37,3,Tepat Waktu
+Wulan Pratama,2 Kamar,Karyawan Tetap,Tunai,18,64,2,Terlambat
+Sari Lestari,1 Kamar,Karyawan Tetap,Transfer,25,37,3,Terlambat
+Tono Saputra,2 Kamar,Karyawan Tetap,Auto-debit,3,40,0,Tepat Waktu
+Hadi Rahma,1 Kamar,Wiraswasta,Transfer,26,61,1,Terlambat
+Eko Rahma,2 Kamar,Wiraswasta,Tunai,28,57,1,Terlambat
+Nanda Utomo,3 Kamar,Karyawan Tetap,Auto-debit,8,29,2,Tepat Waktu
+Andi Wijaya,Studio,Karyawan Kontrak,Transfer,39,49,5,Terlambat
+Indra Rahma,2 Kamar,Wiraswasta,Transfer,8,38,2,Terlambat
+Gita Pratama,1 Kamar,Wiraswasta,Auto-debit,41,39,1,Tepat Waktu
+Dewi Saputra,2 Kamar,Karyawan Tetap,Tunai,34,20,2,Tepat Waktu
+Putri Wijaya,2 Kamar,Karyawan Tetap,Auto-debit,16,56,0,Tepat Waktu
+Wulan Kusuma,1 Kamar,Karyawan Tetap,Tunai,31,55,1,Terlambat
+Lina Nugroho,1 Kamar,Wiraswasta,Tunai,45,32,0,Tepat Waktu
+Hadi Utomo,3 Kamar,Karyawan Tetap,Auto-debit,15,24,1,Tepat Waktu
+Budi Saputra,1 Kamar,Karyawan Tetap,Auto-debit,46,60,0,Tepat Waktu
+Tono Utomo,Studio,Wiraswasta,Auto-debit,18,62,2,Terlambat
+Lina Kusuma,3 Kamar,Karyawan Tetap,Transfer,27,32,2,Tepat Waktu
+Budi Kusuma,3 Kamar,Karyawan Kontrak,Tunai,4,63,1,Terlambat
+Fitri Hidayat,2 Kamar,Karyawan Tetap,Auto-debit,13,32,1,Tepat Waktu
+Sari Santoso,3 Kamar,Karyawan Tetap,Auto-debit,29,55,2,Tepat Waktu
+Budi Pratama,Studio,Karyawan Tetap,Auto-debit,27,51,4,Terlambat
+Sari Nugroho,3 Kamar,Karyawan Tetap,Transfer,17,70,0,Tepat Waktu
+Kiki Santoso,1 Kamar,Karyawan Tetap,Transfer,14,23,2,Tepat Waktu
+Citra Pratama,Studio,Wiraswasta,Transfer,33,53,3,Terlambat
+Tono Lestari,Studio,Wiraswasta,Auto-debit,44,35,4,Terlambat
+Indra Lestari,Studio,Wiraswasta,Auto-debit,27,62,2,Terlambat
+Kiki Wijaya,2 Kamar,Karyawan Tetap,Transfer,26,28,0,Tepat Waktu
+Indra Pratama,Studio,Karyawan Kontrak,Tunai,37,26,1,Tepat Waktu
+Joko Utomo,2 Kamar,Karyawan Tetap,Auto-debit,24,38,2,Tepat Waktu
+Indra Wijaya,Studio,Wiraswasta,Tunai,20,62,3,Terlambat
+Kiki Lestari,Studio,Wiraswasta,Tunai,10,37,0,Tepat Waktu
+Indra Santoso,2 Kamar,Wiraswasta,Transfer,17,23,1,Tepat Waktu
+Nanda Rahma,Studio,Karyawan Kontrak,Auto-debit,41,36,1,Tepat Waktu
+Tono Rahma,Studio,Karyawan Tetap,Auto-debit,45,29,4,Tepat Waktu
+Budi Saputra,1 Kamar,Karyawan Kontrak,Auto-debit,3,39,3,Terlambat
+Nanda Utomo,1 Kamar,Wiraswasta,Auto-debit,43,26,1,Tepat Waktu
+Kiki Kusuma,1 Kamar,Karyawan Tetap,Auto-debit,12,46,3,Terlambat
+Putri Lestari,1 Kamar,Karyawan Kontrak,Auto-debit,45,26,0,Tepat Waktu
+Gita Kusuma,1 Kamar,Karyawan Kontrak,Transfer,20,70,1,Terlambat
+Sari Saputra,2 Kamar,Karyawan Kontrak,Auto-debit,18,42,1,Tepat Waktu
+Dewi Utomo,Studio,Karyawan Tetap,Transfer,12,57,1,Terlambat
+Maya Utomo,3 Kamar,Karyawan Kontrak,Tunai,21,47,2,Terlambat
+Sari Lestari,1 Kamar,Karyawan Kontrak,Auto-debit,46,47,5,Terlambat
+Dewi Hidayat,2 Kamar,Karyawan Kontrak,Auto-debit,43,41,2,Tepat Waktu
+Gita Kusuma,2 Kamar,Wiraswasta,Transfer,21,45,0,Tepat Waktu
+Andi Hidayat,3 Kamar,Wiraswasta,Tunai,12,59,2,Terlambat
+Omar Lestari,2 Kamar,Karyawan Tetap,Transfer,38,58,1,Tepat Waktu
+Wulan Saputra,3 Kamar,Wiraswasta,Auto-debit,43,25,0,Tepat Waktu
+Budi Lestari,Studio,Karyawan Tetap,Tunai,20,34,0,Tepat Waktu
+Maya Nugroho,3 Kamar,Wiraswasta,Auto-debit,30,46,2,Tepat Waktu
+Dewi Kusuma,3 Kamar,Karyawan Tetap,Auto-debit,42,64,3,Terlambat
+Dewi Nugroho,1 Kamar,Karyawan Tetap,Tunai,34,49,1,Tepat Waktu
+Omar Utomo,1 Kamar,Karyawan Kontrak,Tunai,34,55,4,Terlambat
+Hadi Hidayat,3 Kamar,Wiraswasta,Transfer,11,67,1,Terlambat
+Indra Saputra,3 Kamar,Wiraswasta,Auto-debit,18,48,1,Tepat Waktu
+Gita Wijaya,2 Kamar,Wiraswasta,Auto-debit,9,29,0,Tepat Waktu
+Nanda Kusuma,3 Kamar,Karyawan Kontrak,Transfer,35,49,1,Tepat Waktu
+Maya Kusuma,Studio,Wiraswasta,Transfer,31,20,1,Tepat Waktu
+Maya Pratama,1 Kamar,Karyawan Kontrak,Auto-debit,18,47,2,Tepat Waktu
+Andi Wijaya,3 Kamar,Karyawan Tetap,Tunai,35,21,2,Tepat Waktu
+Omar Saputra,3 Kamar,Karyawan Tetap,Transfer,12,23,0,Tepat Waktu
+Sari Santoso,2 Kamar,Karyawan Kontrak,Transfer,27,36,1,Tepat Waktu
+Andi Lestari,2 Kamar,Karyawan Tetap,Tunai,5,69,0,Terlambat
+Tono Lestari,1 Kamar,Karyawan Tetap,Tunai,10,35,2,Terlambat
+Dewi Pratama,3 Kamar,Wiraswasta,Transfer,24,30,4,Terlambat
+Maya Kusuma,2 Kamar,Karyawan Tetap,Tunai,2,39,4,Terlambat
+Joko Utomo,1 Kamar,Karyawan Tetap,Tunai,45,60,0,Terlambat
+Rina Saputra,Studio,Wiraswasta,Auto-debit,23,54,1,Tepat Waktu
+Omar Pratama,Studio,Karyawan Kontrak,Transfer,7,47,3,Terlambat
+Sari Nugroho,3 Kamar,Karyawan Tetap,Tunai,34,61,0,Terlambat
+Citra Hidayat,3 Kamar,Karyawan Kontrak,Tunai,38,37,0,Tepat Waktu
+Putri Saputra,3 Kamar,Karyawan Tetap,Transfer,37,59,0,Tepat Waktu
+Indra Rahma,1 Kamar,Karyawan Kontrak,Auto-debit,23,36,2,Terlambat
+Hadi Nugroho,Studio,Wiraswasta,Auto-debit,6,35,0,Tepat Waktu
+Joko Utomo,3 Kamar,Karyawan Kontrak,Auto-debit,6,38,0,Tepat Waktu
+Kiki Saputra,2 Kamar,Karyawan Kontrak,Tunai,34,42,3,Terlambat
+Dewi Rahma,3 Kamar,Karyawan Kontrak,Transfer,17,34,1,Tepat Waktu
+Rina Utomo,1 Kamar,Karyawan Tetap,Auto-debit,48,50,0,Tepat Waktu
+Sari Pratama,2 Kamar,Karyawan Tetap,Auto-debit,19,34,1,Tepat Waktu
+Putri Wijaya,2 Kamar,Karyawan Tetap,Auto-debit,36,38,0,Tepat Waktu
+Budi Hidayat,Studio,Wiraswasta,Transfer,31,50,1,Terlambat
+Budi Pratama,3 Kamar,Karyawan Tetap,Auto-debit,26,51,2,Tepat Waktu
+Wulan Utomo,1 Kamar,Wiraswasta,Transfer,6,35,2,Terlambat
+Nanda Hidayat,1 Kamar,Wiraswasta,Transfer,29,48,0,Tepat Waktu
+Citra Pratama,Studio,Wiraswasta,Tunai,7,68,0,Terlambat
+Wulan Nugroho,1 Kamar,Karyawan Tetap,Tunai,5,30,2,Terlambat
+Citra Lestari,2 Kamar,Karyawan Tetap,Auto-debit,19,65,0,Tepat Waktu
+Eko Hidayat,2 Kamar,Wiraswasta,Tunai,43,32,2,Terlambat
+Tono Hidayat,1 Kamar,Karyawan Tetap,Auto-debit,11,70,1,Terlambat
+Rina Rahma,3 Kamar,Karyawan Tetap,Transfer,45,39,1,Tepat Waktu
+Wulan Hidayat,3 Kamar,Karyawan Kontrak,Auto-debit,39,22,2,Tepat Waktu
+Indra Utomo,Studio,Karyawan Tetap,Auto-debit,44,56,0,Tepat Waktu
+Tono Kusuma,Studio,Karyawan Tetap,Transfer,34,61,1,Terlambat

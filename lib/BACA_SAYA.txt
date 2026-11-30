@@ -1,0 +1,7 @@
+Letakkan 2 file JAR berikut di folder ini (nama harus sama persis):
+
+  mysql-connector-j-8.0.33.jar            (ada di dalam folder mysql-connector-j-8.0.33)
+  mysql-connector-java-5.1.23-bin.jar     (ada di dalam folder mysql-connector-java-5.1.23)
+
+Setelah itu buka project di NetBeans. Jika tanda seru merah muncul pada Libraries:
+klik kanan Libraries > Add JAR/Folder > pilih kedua file tersebut.
