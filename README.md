@@ -66,3 +66,9 @@ Data Penyewa > Pelatihan (Latih Model) > Evaluasi > Prediksi.
 ## Jika NetBeans tidak mau membuka project
 Buat project baru: File > New Project > Java Application (JDK 8), hapus kelas bawaan, salin semua package
 dari `src/` ke project tersebut, tambahkan kedua JAR lewat Libraries > Add JAR/Folder, atur Main Class `main.Main`.
+
+
+## Pembagian Modul & Kolaborasi
+- **Anggota 1:** Validasi input & utilitas format penyewa
+- **Anggota 2:** Validasi input & ringkasan risiko pada `PredictPanel`
+- **Anggota 3:** Ringkasan evaluasi model pada `EvalPanel` & dokumentasi proyek
