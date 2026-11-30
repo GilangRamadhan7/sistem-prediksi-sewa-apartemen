@@ -26,6 +26,7 @@ public class EvalPanel extends JPanel {
     private final ModelService svc;
     private final JLabel mAcc, mPrec, mRec, mF1;
     private final JLabel info = new JLabel("Latih model terlebih dahulu pada tab 2.");
+    private final JLabel ringkasan = new JLabel("Ringkasan evaluasi akan muncul setelah model dilatih.");
     private final DefaultTableModel cmModel, evalModel;
 
     public EvalPanel(ModelService svc) {
@@ -84,6 +85,12 @@ public class EvalPanel extends JPanel {
         es.setBorder(BorderFactory.createTitledBorder("Hasil Prediksi pada Data Uji"));
         mid.add(es, BorderLayout.CENTER);
         add(mid, BorderLayout.CENTER);
+
+        ringkasan.setBorder(BorderFactory.createCompoundBorder(
+                BorderFactory.createLineBorder(new Color(210, 218, 230)),
+                BorderFactory.createEmptyBorder(6, 10, 6, 10)
+        ));
+        add(ringkasan, BorderLayout.SOUTH);
     }
 
     private JLabel metrik(String judul, JPanel parent) {
@@ -107,9 +114,11 @@ public class EvalPanel extends JPanel {
             return;
         }
         EvaluasiModel ev = svc.evaluasi();
-        mAcc.setText(String.format("%.1f%%", ev.akurasi() * 100));
+        double accPct = ev.akurasi() * 100;
+        double recPct = ev.recall() * 100;
+        mAcc.setText(String.format("%.1f%%", accPct));
         mPrec.setText(String.format("%.1f%%", ev.presisi() * 100));
-        mRec.setText(String.format("%.1f%%", ev.recall() * 100));
+        mRec.setText(String.format("%.1f%%", recPct));
         mF1.setText(String.format("%.1f%%", ev.f1() * 100));
         info.setText("Evaluasi pada " + (svc.pakaiDataLatihUntukEvaluasi() ? "DATA LATIH (tidak ada data uji)" : "DATA UJI")
                 + ": " + ev.total + " sampel  |  Data latih: " + svc.getLatih().size());
@@ -120,5 +129,15 @@ public class EvalPanel extends JPanel {
         for (Object[] r : ev.detail) {
             evalModel.addRow(r);
         }
+
+        int benar = ev.tp + ev.tn;
+        int salah = ev.fp + ev.fn;
+        String catatan = accPct >= 80.0
+                ? "Performa klasifikasi tergolong baik."
+                : (accPct >= 60.0 ? "Performa cukup, pertimbangkan penyesuaian data/parameter." : "Performa masih rendah, evaluasi ulang dataset.");
+        ringkasan.setText(String.format(
+                "Ringkasan: %d benar, %d salah dari %d data (Recall Terlambat: %.1f%%) — %s",
+                benar, salah, ev.total, recPct, catatan
+        ));
     }
 }
