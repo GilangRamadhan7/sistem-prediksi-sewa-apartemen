@@ -22,4 +22,8 @@ public final class Format {
         }
         return b.toString();
     }
+
+    public static boolean isKosong(String teks) {
+        return teks == null || teks.trim().isEmpty();
+    }
 }

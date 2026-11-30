@@ -57,7 +57,18 @@ public final class PenyewaDialog {
             return null;
         }
         if (nama.getText().trim().isEmpty()) {
-            JOptionPane.showMessageDialog(parent, "Nama tidak boleh kosong.");
+            JOptionPane.showMessageDialog(parent, "Nama tidak boleh kosong.", "Validasi Input", JOptionPane.WARNING_MESSAGE);
+            return null;
+        }
+        int lamaBulan = (Integer) lama.getValue();
+        int kaliTerlambat = (Integer) riw.getValue();
+        if (kaliTerlambat > lamaBulan) {
+            JOptionPane.showMessageDialog(
+                    parent,
+                    "Riwayat terlambat tidak boleh melebihi lama tinggal (" + lamaBulan + " bulan).",
+                    "Validasi Input",
+                    JOptionPane.WARNING_MESSAGE
+            );
             return null;
         }
         return new String[]{nama.getText().trim(), (String) tipe.getSelectedItem(), (String) kerja.getSelectedItem(),
